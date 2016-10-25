@@ -9,5 +9,8 @@ Azure Batch Introduction: https://azure.microsoft.com/documentation/articles/bat
 
 ## Release Notes
 
+* 0.2 (October 24 2016)
+ * Add IaaS Windows and Linux support
+
 * 0.1 (July 25 2016)
  * Initial Release
